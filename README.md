@@ -217,3 +217,11 @@ Disclaimer: This repository contains conceptual designs, research, and forward-l
 Last Updated: December 2025 | Saitama, Japan
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. DEEP DIVE: THE AEVASY DRIVE`
+2. `2. COMPREHENSIVE TECHNICAL IMPLEMENTATION`
+3. `3. WHITEPAPER`
